@@ -1,0 +1,6 @@
+venv/
+corpus/pdfs/
+vectorstore/
+__pycache__/
+*.pyc
+*.pkl
